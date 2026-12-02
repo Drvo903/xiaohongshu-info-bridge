@@ -1,7 +1,1397 @@
 {
-  "updated_at": "2026-12-02T00:13:57.170838Z",
+  "updated_at": "2026-12-02T05:08:43.409060Z",
   "source": "xiaohongshu",
   "results": [
+    {
+      "id": "6b004f0d000000002c00f243",
+      "keyword": "上海 同人展",
+      "matched_keywords": [
+        "上海 同人展"
+      ],
+      "title": "12月上海居然有免费原神only？首宣来啦！",
+      "author": "魔都原神only12.19-12.20",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b004f0d000000002c00f243",
+      "summary": null,
+      "likes": 587,
+      "comments": 82,
+      "collects": 259,
+      "location": null,
+      "first_seen_at": "2026-12-01T09:37:54.457590Z",
+      "last_seen_at": "2026-12-02T05:08:43.408910Z"
+    },
+    {
+      "id": "6b0e858c0000000024003e86",
+      "keyword": "上海 同人展",
+      "matched_keywords": [
+        "上海 COMICUP",
+        "上海 同人展"
+      ],
+      "title": "ip正确！请5位二次元去上海COMICUP33漫展",
+      "author": "SH潮生活",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0e858c0000000024003e86",
+      "summary": null,
+      "likes": 1966,
+      "comments": 2746,
+      "collects": 873,
+      "location": null,
+      "first_seen_at": "2026-12-01T09:37:54.457579Z",
+      "last_seen_at": "2026-12-02T05:08:43.408896Z"
+    },
+    {
+      "id": "6b0ebfee000000002c039d13",
+      "keyword": "上海 同人展",
+      "matched_keywords": [
+        "上海 同人展"
+      ],
+      "title": "崩铁同人 only｜开拓：万界余兴 正式定档！",
+      "author": "MeParty星愿派对",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0ebfee000000002c039d13",
+      "summary": null,
+      "likes": 179,
+      "comments": 108,
+      "collects": 114,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:43.408891Z",
+      "last_seen_at": "2026-12-02T05:08:43.408891Z"
+    },
+    {
+      "id": "6b0f79ba000000003200dd0c",
+      "keyword": "上海 同人展",
+      "matched_keywords": [
+        "上海 同人展"
+      ],
+      "title": "来！安排5位二次元上海CP33同人展",
+      "author": "沪玩研究所",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f79ba000000003200dd0c",
+      "summary": null,
+      "likes": 137,
+      "comments": 282,
+      "collects": 69,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:43.408886Z",
+      "last_seen_at": "2026-12-02T05:08:43.408886Z"
+    },
+    {
+      "id": "6b0f7a4e000000002800e4b3",
+      "keyword": "上海 同人展",
+      "matched_keywords": [
+        "上海 同人展"
+      ],
+      "title": "官宣！请5位二次元迷去上海CP33漫展现场！",
+      "author": "SH潮生活",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f7a4e000000002800e4b3",
+      "summary": null,
+      "likes": 212,
+      "comments": 355,
+      "collects": 119,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:43.408880Z",
+      "last_seen_at": "2026-12-02T05:08:43.408880Z"
+    },
+    {
+      "id": "6b0f7a9000000000200043b6",
+      "keyword": "上海 同人展",
+      "matched_keywords": [
+        "上海 同人展"
+      ],
+      "title": "安排！请5位宝去上海CP33漫展现场！",
+      "author": "玩转魔都",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f7a9000000000200043b6",
+      "summary": null,
+      "likes": 225,
+      "comments": 416,
+      "collects": 115,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:43.408876Z",
+      "last_seen_at": "2026-12-02T05:08:43.408876Z"
+    },
+    {
+      "id": "6b0f7d2c000000003201ce66",
+      "keyword": "上海 同人展",
+      "matched_keywords": [
+        "上海 同人展"
+      ],
+      "title": "IP正确！安排5位二次元CP33动漫博览会",
+      "author": "魔都玩趣live",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f7d2c000000003201ce66",
+      "summary": null,
+      "likes": 171,
+      "comments": 303,
+      "collects": 79,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:43.408865Z",
+      "last_seen_at": "2026-12-02T05:08:43.408865Z"
+    },
+    {
+      "id": "6b0f7f72000000003200ef85",
+      "keyword": "上海 同人展",
+      "matched_keywords": [
+        "上海 同人展"
+      ],
+      "title": "上海二次元！请5位去上海COMICUP33漫展",
+      "author": "魔都玩乐情报",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f7f72000000003200ef85",
+      "summary": null,
+      "likes": 507,
+      "comments": 910,
+      "collects": 178,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:43.408849Z",
+      "last_seen_at": "2026-12-02T05:08:43.408849Z"
+    },
+    {
+      "id": "6a567393000000000f0333ad",
+      "keyword": "上海 BML",
+      "matched_keywords": [
+        "上海 BML"
+      ],
+      "title": "谢谢BML2026✨有幸相遇.",
+      "author": "啊澜阿澜",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a567393000000000f0333ad",
+      "summary": null,
+      "likes": 141,
+      "comments": 15,
+      "collects": 6,
+      "location": null,
+      "first_seen_at": "2026-10-09T00:14:53.458010Z",
+      "last_seen_at": "2026-12-02T05:08:30.309052Z"
+    },
+    {
+      "id": "6a57a945000000000f00775f",
+      "keyword": "上海 BML",
+      "matched_keywords": [
+        "上海 BML"
+      ],
+      "title": "你们怎么知道我偶遇了chevy  bw&bml之旅",
+      "author": "Emiliat",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a57a945000000000f00775f",
+      "summary": null,
+      "likes": 14,
+      "comments": 4,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-09-18T05:10:50.107928Z",
+      "last_seen_at": "2026-12-02T05:08:30.309047Z"
+    },
+    {
+      "id": "6a587a46000000001d02207c",
+      "keyword": "上海 BML",
+      "matched_keywords": [
+        "上海 BML"
+      ],
+      "title": "雨中的BML电车",
+      "author": "龙猫宝宝巴士",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a587a46000000001d02207c",
+      "summary": null,
+      "likes": 8,
+      "comments": 2,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-09-28T05:10:49.043437Z",
+      "last_seen_at": "2026-12-02T05:08:30.309042Z"
+    },
+    {
+      "id": "6a5c536a00000000100298ed",
+      "keyword": "上海 BML",
+      "matched_keywords": [
+        "上海 BML"
+      ],
+      "title": "波折的BW&BML2026记/返图",
+      "author": "朝雨暮雲",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a5c536a00000000100298ed",
+      "summary": null,
+      "likes": 14,
+      "comments": 2,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-09-27T09:09:53.255124Z",
+      "last_seen_at": "2026-12-02T05:08:30.309036Z"
+    },
+    {
+      "id": "6a641371000000000f01ec51",
+      "keyword": "上海 BML",
+      "matched_keywords": [
+        "上海 BML"
+      ],
+      "title": "bw 拍的胶卷终于洗出来了（欣小萌）",
+      "author": "小蝴蝶",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a641371000000000f01ec51",
+      "summary": null,
+      "likes": 17,
+      "comments": 0,
+      "collects": 2,
+      "location": null,
+      "first_seen_at": "2026-09-22T09:37:53.938893Z",
+      "last_seen_at": "2026-12-02T05:08:30.309029Z"
+    },
+    {
+      "id": "6a73d1300000000025004a37",
+      "keyword": "上海 BML",
+      "matched_keywords": [
+        "上海 BML"
+      ],
+      "title": null,
+      "author": "是太阳酱不是x酱",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a73d1300000000025004a37",
+      "summary": null,
+      "likes": 2,
+      "comments": 0,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-12-01T09:37:41.207847Z",
+      "last_seen_at": "2026-12-02T05:08:30.309018Z"
+    },
+    {
+      "id": "6a8fd34a0000000021025996",
+      "keyword": "上海 BML",
+      "matched_keywords": [
+        "上海 BML"
+      ],
+      "title": "B站/王者荣耀/KPL项目公司招舞台监督实习生",
+      "author": "小鱼大王（事业版）🔥🔥",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a8fd34a0000000021025996",
+      "summary": null,
+      "likes": 62,
+      "comments": 20,
+      "collects": 25,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:30.309012Z",
+      "last_seen_at": "2026-12-02T05:08:30.309012Z"
+    },
+    {
+      "id": "6aa1113c000000001001fdf8",
+      "keyword": "上海 BML",
+      "matched_keywords": [
+        "上海 BML"
+      ],
+      "title": "BML应援棒断开了怎么修复啊啊啊",
+      "author": "晨兴",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6aa1113c000000001001fdf8",
+      "summary": null,
+      "likes": 2,
+      "comments": 4,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:30.308996Z",
+      "last_seen_at": "2026-12-02T05:08:30.308996Z"
+    },
+    {
+      "id": "6a6b60530000000032020690",
+      "keyword": "上海 BilibiliWorld",
+      "matched_keywords": [
+        "上海 BilibiliWorld",
+        "上海 BW"
+      ],
+      "title": "40万二次元挤爆上海🔥这届BW我脚废了但值得",
+      "author": "二次元分身",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a6b60530000000032020690",
+      "summary": null,
+      "likes": 32,
+      "comments": 3,
+      "collects": 17,
+      "location": null,
+      "first_seen_at": "2026-11-11T05:16:03.588595Z",
+      "last_seen_at": "2026-12-02T05:08:16.208008Z"
+    },
+    {
+      "id": "6a6f65170000000028004291",
+      "keyword": "上海 BW",
+      "matched_keywords": [
+        "上海 BW"
+      ],
+      "title": "当初让你去上海跟害你似的",
+      "author": "猫猫鬼鬼",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a6f65170000000028004291",
+      "summary": null,
+      "likes": 406,
+      "comments": 35,
+      "collects": 58,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:16.208002Z",
+      "last_seen_at": "2026-12-02T05:08:16.208002Z"
+    },
+    {
+      "id": "6a5036930000000007021643",
+      "keyword": "上海 BilibiliWorld",
+      "matched_keywords": [
+        "上海 BilibiliWorld",
+        "上海 BW"
+      ],
+      "title": "BW2026逛展攻略｜CS展台到底有什么好玩的？👀",
+      "author": "CS:GO",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6a5036930000000007021643",
+      "summary": null,
+      "likes": 866,
+      "comments": 700,
+      "collects": 82,
+      "location": null,
+      "first_seen_at": "2026-10-18T03:25:16.185659Z",
+      "last_seen_at": "2026-12-02T05:08:16.207994Z"
+    },
+    {
+      "id": "6ac8cc16000000001a0222e2",
+      "keyword": "上海 BW",
+      "matched_keywords": [
+        "上海 BW"
+      ],
+      "title": "BW×REDLAND REMIX｜疯狂动物城的无限可能",
+      "author": "墨澜_Jocelyn",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6ac8cc16000000001a0222e2",
+      "summary": null,
+      "likes": 36,
+      "comments": 0,
+      "collects": 6,
+      "location": null,
+      "first_seen_at": "2026-12-01T09:37:28.126654Z",
+      "last_seen_at": "2026-12-02T05:08:16.207986Z"
+    },
+    {
+      "id": "6ac84762000000001402dff1",
+      "keyword": "上海 BW",
+      "matched_keywords": [
+        "上海 BW"
+      ],
+      "title": "上海BW漫展展台拍摄/上海BW漫展跟拍/",
+      "author": "柠檬美学影像",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6ac84762000000001402dff1",
+      "summary": null,
+      "likes": 0,
+      "comments": 0,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-11-28T03:09:12.994845Z",
+      "last_seen_at": "2026-12-02T05:08:16.207980Z"
+    },
+    {
+      "id": "6aec258a0000000007001e16",
+      "keyword": "上海 BW",
+      "matched_keywords": [
+        "上海 BW"
+      ],
+      "title": "上海格兰格拉索31年1983比利时代精品单桶！",
+      "author": "龙粤估酒社",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6aec258a0000000007001e16",
+      "summary": null,
+      "likes": 6,
+      "comments": 3,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-11-27T05:08:07.215493Z",
+      "last_seen_at": "2026-12-02T05:08:16.207974Z"
+    },
+    {
+      "id": "6affd838000000002b01b18d",
+      "keyword": "上海 BW",
+      "matched_keywords": [
+        "上海 BW"
+      ],
+      "title": "求上海bw抢票指导😭",
+      "author": "🤯",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6affd838000000002b01b18d",
+      "summary": null,
+      "likes": 17,
+      "comments": 25,
+      "collects": 2,
+      "location": null,
+      "first_seen_at": "2026-11-21T09:27:39.656073Z",
+      "last_seen_at": "2026-12-02T05:08:16.207964Z"
+    },
+    {
+      "id": "6b0d4409000000002a00f57c",
+      "keyword": "上海 BW",
+      "matched_keywords": [
+        "上海 BW"
+      ],
+      "title": "rt",
+      "author": "共进退",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0d4409000000002a00f57c",
+      "summary": null,
+      "likes": 3,
+      "comments": 16,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-12-01T09:37:28.126620Z",
+      "last_seen_at": "2026-12-02T05:08:16.207940Z"
+    },
+    {
+      "id": "6afd6b710000000018039c26",
+      "keyword": "杭州 桌游 跑团",
+      "matched_keywords": [
+        "杭州 桌游 跑团"
+      ],
+      "title": "客人要我讲解桌游时我的头痛程度",
+      "author": "杭州M桌游俱乐部",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6afd6b710000000018039c26",
+      "summary": null,
+      "likes": 14,
+      "comments": 1,
+      "collects": 4,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:08:03.077063Z",
+      "last_seen_at": "2026-12-02T05:08:03.077063Z"
+    },
+    {
+      "id": "6b091dbc000000002a02b3ac",
+      "keyword": "杭州 桌游 跑团",
+      "matched_keywords": [
+        "杭州 桌游 跑团"
+      ],
+      "title": null,
+      "author": "gls",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b091dbc000000002a02b3ac",
+      "summary": null,
+      "likes": 1,
+      "comments": 12,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-11-27T09:37:24.936509Z",
+      "last_seen_at": "2026-12-02T05:08:03.076965Z"
+    },
+    {
+      "id": "6b0ecc9b000000003200f038",
+      "keyword": "杭州 漫展",
+      "matched_keywords": [
+        "杭州 ONLY 同人展",
+        "杭州 漫展"
+      ],
+      "title": "来玩来玩🥺",
+      "author": "隔岸离江",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0ecc9b000000003200f038",
+      "summary": null,
+      "likes": 20,
+      "comments": 6,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-12-02T00:10:26.793570Z",
+      "last_seen_at": "2026-12-02T05:07:49.327545Z"
+    },
+    {
+      "id": "6b0efeea000000003201ef43",
+      "keyword": "杭州 ONLY 同人展",
+      "matched_keywords": [
+        "杭州 ONLY 同人展"
+      ],
+      "title": "还是第一次为一个only展跑外地",
+      "author": "颠颠",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0efeea000000003201ef43",
+      "summary": null,
+      "likes": 31,
+      "comments": 2,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:49.327541Z",
+      "last_seen_at": "2026-12-02T05:07:49.327541Z"
+    },
+    {
+      "id": "6b0d61bb0000000009023520",
+      "keyword": "杭州 ONLY 同人展",
+      "matched_keywords": [
+        "杭州 ONLY 同人展"
+      ],
+      "title": "杭州SLO欧美only·参展确认·摊宣第二弹",
+      "author": "惑星Wakusei",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0d61bb0000000009023520",
+      "summary": null,
+      "likes": 102,
+      "comments": 13,
+      "collects": 8,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:49.327535Z",
+      "last_seen_at": "2026-12-02T05:07:49.327535Z"
+    },
+    {
+      "id": "6b0f6c020000000009022603",
+      "keyword": "杭州 ONLY 同人展",
+      "matched_keywords": [
+        "杭州 ONLY 同人展"
+      ],
+      "title": "1.24杭州特摄o皮套自由行申请",
+      "author": "阙阙（沉迷特摄版）",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f6c020000000009022603",
+      "summary": null,
+      "likes": 93,
+      "comments": 14,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:49.327518Z",
+      "last_seen_at": "2026-12-02T05:07:49.327518Z"
+    },
+    {
+      "id": "6b0ed0c9000000002c019030",
+      "keyword": "杭州 西湖区 周末活动",
+      "matched_keywords": [
+        "杭州 西湖区 周末活动"
+      ],
+      "title": "杭州西湖宝藏乐园✨青少年宫遛娃真的太香了",
+      "author": "巧真真Kiko",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0ed0c9000000002c019030",
+      "summary": null,
+      "likes": 2,
+      "comments": 0,
+      "collects": 4,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:35.995136Z",
+      "last_seen_at": "2026-12-02T05:07:35.995136Z"
+    },
+    {
+      "id": "6b0f034e000000002100e05f",
+      "keyword": "杭州 西湖区 周末活动",
+      "matched_keywords": [
+        "杭州 西湖区 周末活动"
+      ],
+      "title": "12月5-6日杭州周末遛娃活动｜户外、科技、森林",
+      "author": "杭州哇哦妈妈",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f034e000000002100e05f",
+      "summary": null,
+      "likes": 0,
+      "comments": 0,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:35.995131Z",
+      "last_seen_at": "2026-12-02T05:07:35.995131Z"
+    },
+    {
+      "id": "6b0f6a7f000000003201e48d",
+      "keyword": "杭州 西湖区 周末活动",
+      "matched_keywords": [
+        "杭州 西湖区 周末活动"
+      ],
+      "title": "本周必逛❤️杭州古物市集|旧物爱好者集合",
+      "author": "秋鱼",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f6a7f000000003201e48d",
+      "summary": null,
+      "likes": 41,
+      "comments": 7,
+      "collects": 23,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:35.995126Z",
+      "last_seen_at": "2026-12-02T05:07:35.995126Z"
+    },
+    {
+      "id": "6b0f92e20000000029026f23",
+      "keyword": "杭州 西湖区 周末活动",
+      "matched_keywords": [
+        "杭州 西湖区 周末活动"
+      ],
+      "title": "杭州西湖区|院子里的银杏季客人拍疯了",
+      "author": "奇趴老板娘的院子",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f92e20000000029026f23",
+      "summary": null,
+      "likes": 2,
+      "comments": 1,
+      "collects": 2,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:35.995105Z",
+      "last_seen_at": "2026-12-02T05:07:35.995105Z"
+    },
+    {
+      "id": "6b0e408d0000000020035f5a",
+      "keyword": "杭州 主题饮品",
+      "matched_keywords": [
+        "杭州 主题饮品"
+      ],
+      "title": "西湖圣诞跨年 • 杭州君悦节日餐桌指南🎆",
+      "author": "杭州君悦酒店",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0e408d0000000020035f5a",
+      "summary": null,
+      "likes": 9,
+      "comments": 0,
+      "collects": 5,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:19.093898Z",
+      "last_seen_at": "2026-12-02T05:07:19.093898Z"
+    },
+    {
+      "id": "6b078f07000000002a03bcaf",
+      "keyword": "杭州 主题饮品",
+      "matched_keywords": [
+        "杭州 主题饮品"
+      ],
+      "title": "四时有序，入冬宜温养｜🫚姜养冬蕴系列上新啦",
+      "author": "方回春堂文创",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b078f07000000002a03bcaf",
+      "summary": null,
+      "likes": 9,
+      "comments": 3,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:19.093893Z",
+      "last_seen_at": "2026-12-02T05:07:19.093893Z"
+    },
+    {
+      "id": "6b0e4879000000002900f653",
+      "keyword": "杭州 主题饮品",
+      "matched_keywords": [
+        "杭州 主题饮品"
+      ],
+      "title": "🎠鎏光序曲｜开启圣诞绮梦",
+      "author": "杭州西溪喜来登大酒店",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0e4879000000002900f653",
+      "summary": null,
+      "likes": 34,
+      "comments": 48,
+      "collects": 28,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:19.093886Z",
+      "last_seen_at": "2026-12-02T05:07:19.093886Z"
+    },
+    {
+      "id": "6b0eada2000000002003d487",
+      "keyword": "杭州 主题饮品",
+      "matched_keywords": [
+        "杭州 主题饮品"
+      ],
+      "title": "杭州生日主题茶歇｜银器+蓝白系列",
+      "author": "睿诚食品·企业下午茶·茶歇",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0eada2000000002003d487",
+      "summary": null,
+      "likes": 1,
+      "comments": 1,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:19.093869Z",
+      "last_seen_at": "2026-12-02T05:07:19.093869Z"
+    },
+    {
+      "id": "6b0d07da000000002b0246a2",
+      "keyword": "杭州 湖滨银泰 快闪",
+      "matched_keywords": [
+        "杭州 湖滨银泰 快闪"
+      ],
+      "title": "11.30湖滨银泰in77好物分享～",
+      "author": "噢 是碎碎念的Aka呀～",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0d07da000000002b0246a2",
+      "summary": null,
+      "likes": 6,
+      "comments": 14,
+      "collects": 4,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:06.587532Z",
+      "last_seen_at": "2026-12-02T05:07:06.587532Z"
+    },
+    {
+      "id": "6b0eaf6f000000002400257e",
+      "keyword": "杭州 湖滨银泰 快闪",
+      "matched_keywords": [
+        "杭州 湖滨银泰 快闪"
+      ],
+      "title": "西湖边的pingu快闪～",
+      "author": "intpmomo",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0eaf6f000000002400257e",
+      "summary": null,
+      "likes": 1,
+      "comments": 0,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:06.587525Z",
+      "last_seen_at": "2026-12-02T05:07:06.587525Z"
+    },
+    {
+      "id": "6b0eb7e3000000002c01bc99",
+      "keyword": "杭州 湖滨银泰 快闪",
+      "matched_keywords": [
+        "杭州 湖滨银泰 快闪"
+      ],
+      "title": null,
+      "author": "神秘小树",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0eb7e3000000002c01bc99",
+      "summary": null,
+      "likes": 2,
+      "comments": 0,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:06.587517Z",
+      "last_seen_at": "2026-12-02T05:07:06.587517Z"
+    },
+    {
+      "id": "6b0ed272000000003400a52f",
+      "keyword": "杭州 湖滨银泰 快闪",
+      "matched_keywords": [
+        "杭州 湖滨银泰 快闪"
+      ],
+      "title": "快闪打卡／3D立体贴纸（杭州篇）",
+      "author": "Hedy_涵",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0ed272000000003400a52f",
+      "summary": null,
+      "likes": 0,
+      "comments": 0,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:07:06.587499Z",
+      "last_seen_at": "2026-12-02T05:07:06.587499Z"
+    },
+    {
+      "id": "6afdad0f000000001603320a",
+      "keyword": "杭州 模型展",
+      "matched_keywords": [
+        "杭州 模型展"
+      ],
+      "title": "偶遇心动模型",
+      "author": "晴天",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6afdad0f000000001603320a",
+      "summary": null,
+      "likes": 1,
+      "comments": 0,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-11-21T03:18:14.611355Z",
+      "last_seen_at": "2026-12-02T05:06:00.507285Z"
+    },
+    {
+      "id": "6b0a5947000000002a01ca91",
+      "keyword": "杭州 模型展",
+      "matched_keywords": [
+        "杭州 模型展"
+      ],
+      "title": "全比例双层救援车",
+      "author": "IU.是泰熙呀！",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0a5947000000002a01ca91",
+      "summary": null,
+      "likes": 12,
+      "comments": 0,
+      "collects": 5,
+      "location": null,
+      "first_seen_at": "2026-11-28T09:06:00.160048Z",
+      "last_seen_at": "2026-12-02T05:06:00.507274Z"
+    },
+    {
+      "id": "6af80c43000000002b025321",
+      "keyword": "杭州 模型展",
+      "matched_keywords": [
+        "杭州 模型展"
+      ],
+      "title": "杭州第二届模型展｜看完直接被种草了",
+      "author": "圆又一",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6af80c43000000002b025321",
+      "summary": null,
+      "likes": 2,
+      "comments": 0,
+      "collects": 2,
+      "location": null,
+      "first_seen_at": "2026-11-30T00:05:57.328656Z",
+      "last_seen_at": "2026-12-02T05:06:00.507259Z"
+    },
+    {
+      "id": "6b0f48f6000000003403b990",
+      "keyword": "杭州 模型展",
+      "matched_keywords": [
+        "杭州 模型展"
+      ],
+      "title": "杭州模型展限定｜兰博基尼Revuelto",
+      "author": "GT 7000",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0f48f6000000003403b990",
+      "summary": null,
+      "likes": 90,
+      "comments": 33,
+      "collects": 29,
+      "location": null,
+      "first_seen_at": "2026-12-02T00:11:18.888740Z",
+      "last_seen_at": "2026-12-02T05:06:00.507231Z"
+    },
+    {
+      "id": "6ad18c99000000001500bfdc",
+      "keyword": "杭州 VOCALOID",
+      "matched_keywords": [
+        "杭州 VOCALOID"
+      ],
+      "title": "北京场&杭州场 两次葱韵环京的摊位记录！",
+      "author": "术语林音",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6ad18c99000000001500bfdc",
+      "summary": null,
+      "likes": 19,
+      "comments": 0,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-10-16T09:40:30.611608Z",
+      "last_seen_at": "2026-12-02T05:05:47.938270Z"
+    },
+    {
+      "id": "6abfa7c4000000001a02928d",
+      "keyword": "杭州 VOCALOID",
+      "matched_keywords": [
+        "杭州 VOCALOID"
+      ],
+      "title": "跟着铁道员一起旅行🧳",
+      "author": "月光讚花",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6abfa7c4000000001a02928d",
+      "summary": null,
+      "likes": 277,
+      "comments": 11,
+      "collects": 13,
+      "location": null,
+      "first_seen_at": "2026-10-11T03:12:51.135295Z",
+      "last_seen_at": "2026-12-02T05:05:47.938264Z"
+    },
+    {
+      "id": "6af7c4e600000000250119ab",
+      "keyword": "杭州 VOCALOID",
+      "matched_keywords": [
+        "杭州 VOCALOID"
+      ],
+      "title": "那个看起来像可疑人士的血猎",
+      "author": "影子柠檬",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6af7c4e600000000250119ab",
+      "summary": null,
+      "likes": 14,
+      "comments": 3,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-11-21T03:18:00.462244Z",
+      "last_seen_at": "2026-12-02T05:05:47.938258Z"
+    },
+    {
+      "id": "6b08111b0000000026012260",
+      "keyword": "杭州 VOCALOID",
+      "matched_keywords": [
+        "杭州 VOCALOID"
+      ],
+      "title": "梦乡自由行求助力",
+      "author": "一只猫",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b08111b0000000026012260",
+      "summary": null,
+      "likes": 21,
+      "comments": 28,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-11-27T00:06:46.100790Z",
+      "last_seen_at": "2026-12-02T05:05:47.938236Z"
+    },
+    {
+      "id": "6b03b614000000002a00e9ee",
+      "keyword": "杭州 ACG Live",
+      "matched_keywords": [
+        "杭州 ACG Live"
+      ],
+      "title": "地偶+乐队主办累死我了",
+      "author": "小染Some_眩晕症Megrims",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b03b614000000002a00e9ee",
+      "summary": null,
+      "likes": 93,
+      "comments": 12,
+      "collects": 16,
+      "location": null,
+      "first_seen_at": "2026-12-02T00:10:43.264485Z",
+      "last_seen_at": "2026-12-02T05:05:35.741516Z"
+    },
+    {
+      "id": "6b02cfb9000000002a013983",
+      "keyword": "杭州 ACG Live",
+      "matched_keywords": [
+        "杭州 ACG Live"
+      ],
+      "title": "【定档】杭州音乐番only4.0",
+      "author": "杭州音乐番only",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b02cfb9000000002a013983",
+      "summary": null,
+      "likes": 267,
+      "comments": 63,
+      "collects": 40,
+      "location": null,
+      "first_seen_at": "2026-11-26T00:06:42.805418Z",
+      "last_seen_at": "2026-12-02T05:05:35.741511Z"
+    },
+    {
+      "id": "6b042fec000000002b02945d",
+      "keyword": "杭州 ACG Live",
+      "matched_keywords": [
+        "杭州 ACG Live"
+      ],
+      "title": "11.29参演ACG乐队拼盘！ETA演艺活动中心",
+      "author": "打车六七十_official",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b042fec000000002b02945d",
+      "summary": null,
+      "likes": 13,
+      "comments": 1,
+      "collects": 5,
+      "location": null,
+      "first_seen_at": "2026-11-26T00:06:42.805395Z",
+      "last_seen_at": "2026-12-02T05:05:35.741504Z"
+    },
+    {
+      "id": "6b0e7bd0000000003200f355",
+      "keyword": "杭州 ACG Live",
+      "matched_keywords": [
+        "杭州 ACG Live"
+      ],
+      "title": "✨refine✨11.29拼盘顺利收官～",
+      "author": "refine",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b0e7bd0000000003200f355",
+      "summary": null,
+      "likes": 17,
+      "comments": 9,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-12-01T09:35:46.506025Z",
+      "last_seen_at": "2026-12-02T05:05:35.741483Z"
+    },
+    {
+      "id": "6ae830e3000000001803821f",
+      "keyword": "杭州 桌游",
+      "matched_keywords": [
+        "杭州 桌游"
+      ],
+      "title": "杭州英语角｜找8个朋友边玩桌游边练英语!",
+      "author": "是鎏霖耶",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6ae830e3000000001803821f",
+      "summary": null,
+      "likes": 7,
+      "comments": 8,
+      "collects": 4,
+      "location": null,
+      "first_seen_at": "2026-11-04T00:09:58.927035Z",
+      "last_seen_at": "2026-12-02T05:04:41.249225Z"
+    },
+    {
+      "id": "6afdbaed000000002501eebf",
+      "keyword": "杭州 DND",
+      "matched_keywords": [
+        "杭州 DND"
+      ],
+      "title": "dnd3r虫年招募",
+      "author": "小红薯64AF6980",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6afdbaed000000002501eebf",
+      "summary": null,
+      "likes": 4,
+      "comments": 10,
+      "collects": 1,
+      "location": null,
+      "first_seen_at": "2026-11-26T00:05:50.194931Z",
+      "last_seen_at": "2026-12-02T05:03:54.915735Z"
+    },
+    {
+      "id": "6afdb744000000002c00e91e",
+      "keyword": "杭州 DND",
+      "matched_keywords": [
+        "杭州 DND"
+      ],
+      "title": null,
+      "author": "哈？",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6afdb744000000002c00e91e",
+      "summary": null,
+      "likes": 10,
+      "comments": 24,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-11-26T00:05:50.194910Z",
+      "last_seen_at": "2026-12-02T05:03:54.915727Z"
+    },
+    {
+      "id": "6afe9194000000002b03246d",
+      "keyword": "杭州 DND",
+      "matched_keywords": [
+        "杭州 DND"
+      ],
+      "title": "dnd短团求带！",
+      "author": "嘎嘎不熬夜",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6afe9194000000002b03246d",
+      "summary": null,
+      "likes": 1,
+      "comments": 12,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-11-26T00:05:50.194880Z",
+      "last_seen_at": "2026-12-02T05:03:54.915690Z"
+    },
+    {
+      "id": "6b050ccd000000002b038a8f",
+      "keyword": "杭州 TRPG",
+      "matched_keywords": [
+        "杭州 TRPG"
+      ],
+      "title": "为了让所有人都玩上跑团，我们做了这个…",
+      "author": "烛阴丨简单桌游的简单酱",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b050ccd000000002b038a8f",
+      "summary": null,
+      "likes": 122,
+      "comments": 32,
+      "collects": 51,
+      "location": null,
+      "first_seen_at": "2026-11-26T00:05:39.195085Z",
+      "last_seen_at": "2026-12-02T05:03:42.779932Z"
+    },
+    {
+      "id": "6b056d89000000001803858f",
+      "keyword": "杭州 TRPG",
+      "matched_keywords": [
+        "杭州 TRPG"
+      ],
+      "title": "简简单单trpg 会参加上海bgm 和杭州JM04",
+      "author": "杭州GM瘦人术士",
+      "published_at": null,
+      "url": "https://www.xiaohongshu.com/explore/6b056d89000000001803858f",
+      "summary": null,
+      "likes": 14,
+      "comments": 4,
+      "collects": 4,
+      "location": null,
+      "first_seen_at": "2026-11-26T00:05:39.195069Z",
+      "last_seen_at": "2026-12-02T05:03:42.779921Z"
+    },
+    {
+      "id": "6b0fa3ec000000002503f46c",
+      "keyword": "杭州 快闪",
+      "matched_keywords": [
+        "杭州 快闪"
+      ],
+      "title": "汪苏泷杭州快闪",
+      "author": "闭眼小咸鱼",
+      "published_at": "2026-12-02T04:51:56Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0fa3ec000000002503f46c",
+      "summary": "今日14:30场，新品➕10，其余➕5，不包邮，走平台，抱枕自留，其余均可带",
+      "likes": 0,
+      "comments": 2,
+      "collects": 0,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:06:10.984684Z",
+      "last_seen_at": "2026-12-02T05:06:10.984684Z"
+    },
+    {
+      "id": "6b0f9f82000000002c0357e4",
+      "keyword": "杭州 工联CC",
+      "matched_keywords": [
+        "杭州 工联CC"
+      ],
+      "title": "次元站的原谷动漫居然要闭店了！",
+      "author": "阿馋",
+      "published_at": "2026-12-02T04:33:06Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f9f82000000002c0357e4",
+      "summary": "觉得他们家摆谷老好看了！ 每次路过都忍不住抽点樱兰 之前10元3件谷美也很划算 但商场业态调整什么鬼 次元站难道连二次元店都要调整了吗？ 不过又要变成女仆/Lolita店了吧？ 吃谷人有点点害怕 没有说女仆还有服装店不好的意思 #线下吃谷[话题]# #原谷动漫[话题]# #吃谷[话题]# #工联cc[话题]# #次元站[话题]# #二次元[话题]# #杭州二次元[话题]# #谷美[话题]# #白菜谷美[话题]# #次元聚集地[话题]#",
+      "likes": 1,
+      "comments": 0,
+      "collects": 1,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:00:27.563940Z",
+      "last_seen_at": "2026-12-02T05:00:27.563940Z"
+    },
+    {
+      "id": "6b0f9c70000000002c03ae2b",
+      "keyword": "杭州 快闪",
+      "matched_keywords": [
+        "杭州 快闪"
+      ],
+      "title": null,
+      "author": "佛系少女",
+      "published_at": "2026-12-02T04:20:00Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f9c70000000002c03ae2b",
+      "summary": "杭州快闪 12.2 11.00场次最新情况",
+      "likes": 1,
+      "comments": 8,
+      "collects": 0,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:06:21.236436Z",
+      "last_seen_at": "2026-12-02T05:06:21.236436Z"
+    },
+    {
+      "id": "6b0f9a6500000000300021d3",
+      "keyword": "杭州 快闪",
+      "matched_keywords": [
+        "杭州 快闪"
+      ],
+      "title": "罗曼星球杭州快闪🉑帮带",
+      "author": "YYQX",
+      "published_at": "2026-12-02T04:11:17Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f9a6500000000300021d3",
+      "summary": null,
+      "likes": 0,
+      "comments": 11,
+      "collects": 0,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:06:32.343758Z",
+      "last_seen_at": "2026-12-02T05:06:32.343758Z"
+    },
+    {
+      "id": "6b0f99f300000000290255b4",
+      "keyword": "杭州 ONLY",
+      "matched_keywords": [
+        "杭州 ONLY"
+      ],
+      "title": "【互动NPC】那位名动长安的剑客",
+      "author": "1.16杭州唤星王者O",
+      "published_at": "2026-12-02T04:09:23Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f99f300000000290255b4",
+      "summary": "大河之剑天上来！ 第一位互动NPC公布！✨ 当天@瓦达西冗白捏 将以李白形态出击！ 各位召唤师，来现场讨教剑术吧[派对R] #杭州唤星王者ONLY[话题]# #王者荣耀组队[话题]# #王者荣耀李白[话题]# #王者cos[话题]#",
+      "likes": 3,
+      "comments": 1,
+      "collects": 1,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:02:44.872041Z",
+      "last_seen_at": "2026-12-02T05:02:44.872041Z"
+    },
+    {
+      "id": "6b0f992a000000003403a834",
+      "keyword": "杭州 桌游",
+      "matched_keywords": [
+        "杭州 桌游"
+      ],
+      "title": "杭州桌游店招人丨可兼职丨免费住宿",
+      "author": "o",
+      "published_at": "2026-12-02T04:06:02Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f992a000000003403a834",
+      "summary": "杭州的桌游店招人啦，是日结 3oo /h每天十张左右 需要能沟通，能提供情绪价值，性格好的女宝宝。 🗯️工作内容：协助店长安排人手，招待客户，整理桌面，打扫卫生，整理物品。 工作时间是下午 2:00 到晚上 11:00（有事可以提前走，跟店长说一声） 没有复杂的同事关系，店长不定期零食下午茶各种福利。全职和兼职都要人！！宝子们快来和我做同事#桌游[话题]# #情绪价值[话题]# #招不到人啊谁懂啊[话题]# #高薪工作[话题]# #神仙工作[话题]# #轻松的工作[话题]# #招募令[话题]# #令人心动的工作[话题]#",
+      "likes": 1,
+      "comments": 1,
+      "collects": 1,
+      "location": "贵州",
+      "first_seen_at": "2026-12-02T05:04:30.807601Z",
+      "last_seen_at": "2026-12-02T05:04:30.807601Z"
+    },
+    {
+      "id": "6b0f93fe00000000340396d3",
+      "keyword": "杭州 漫展",
+      "matched_keywords": [
+        "杭州 漫展"
+      ],
+      "title": "1.1-1.3杭州环形第三批摄影自由行申请",
+      "author": "漪澜",
+      "published_at": "2026-12-02T03:43:58Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f93fe00000000340396d3",
+      "summary": "1.1-1.3杭州环形第三批摄影自由行申请 时间：2027年1月1日-1月3日 地点：杭州大会展中心 1.1：配音演员袁铭喆、配音演员刘一鸣、夕楼、橘kikuko、猫点子、布匪、子雾 1.2：配音演员文森、coke、薯子片、渐夏、三千风雪 1.3：配音演员赵路、时岚&方岐、淮南&拾八、安楠又楠、初壹、阿水 超多人气嘉宾等你来相见！ cn漪澜 想要申请1.1/1.2/1.3摄影自由行 快来找我玩吧！ #环形宇宙动漫游戏嘉年华[话题]# #二次元团聚时刻[话题]# #漫展[话题]# #杭州大会展中心[话题]#",
+      "likes": 4,
+      "comments": 6,
+      "collects": 0,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:04:51.228092Z",
+      "last_seen_at": "2026-12-02T05:04:51.228092Z"
+    },
+    {
+      "id": "6b0f937000000000340121b4",
+      "keyword": "杭州 工联CC",
+      "matched_keywords": [
+        "杭州 工联CC"
+      ],
+      "title": "【闭店通知】原谷动漫杭州工联CC店撤店福利",
+      "author": "原谷动漫杭州工联CC店",
+      "published_at": "2026-12-02T03:41:36Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f937000000000340121b4",
+      "summary": "因商场整体业态规划调整 原谷动漫杭州工联CC店将于1月初闭店 ✅撤店福利： 谷美直购10元3件， 全场现货3件5折，最低3件2折 ⏰活动时间：12月3日—12月27日 🎁到店福利免费送：间谍过家家海报、说谎的小狗特典卡、购物袋、盗墓笔记购物袋、抽赏小卡 欢迎大家到店逛逛选购！ #原谷动漫杭州工联店[话题]# #工联cc次元站[话题]# #原谷动漫[话题]#",
+      "likes": 39,
+      "comments": 12,
+      "collects": 23,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:00:39.817584Z",
+      "last_seen_at": "2026-12-02T05:00:39.817584Z"
+    },
+    {
+      "id": "6b0f8dd70000000009020c85",
+      "keyword": "杭州 COC",
+      "matched_keywords": [
+        "杭州 COC"
+      ],
+      "title": "转塘理想城旋转楼梯loft！朝南45方只要3000",
+      "author": "转塘租房-五月",
+      "published_at": "2026-12-02T03:30:24Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f8dd70000000009020c85",
+      "summary": "转塘颜值党看过来❗❗这个旋转楼梯真的太绝了😭 网红风loft，拍照随手出大片，自住、简单直播都合适📸 📍杭州西湖转塘｜Co.C理想城 ✅45方一室一厅｜朝南户型☀️ ✅标志性网红旋转楼梯！氛围感拉满 ✅上下分层动静分离，空间感超棒 朝南采光真的绝，阳光直接洒进房间，干爽不压抑💯 装修是超火的网红风格，好看又好打理，家电齐全拎包入住！ 地段直接加分💥 靠近6号线地铁🚇，去滨江通勤超方便 周边配套成熟，购物吃饭一站式搞定 小区环境好，电梯房，出入很省心 重点价格来啦‼️ 高颜值旋转楼梯网红loft 仅3000🥳 这种网红户型真的很稀缺，喜欢的宝子别犹豫！ 手慢#杭州租房[话题]# #西湖区租房[话题]# #转塘租房[话题]# #CoC理想城租房[话题]# #杭州loft租房[话题]# #旋转楼梯loft[话题]# #六号线租房[话题]# #滨江通勤租房[话题]# #杭州网红租房[话题]# #杭州一室一厅租房[话题]#",
+      "likes": 0,
+      "comments": 0,
+      "collects": 0,
+      "location": null,
+      "first_seen_at": "2026-12-02T05:04:07.469456Z",
+      "last_seen_at": "2026-12-02T05:04:07.469456Z"
+    },
+    {
+      "id": "6b0f8eda00000000300260a6",
+      "keyword": "杭州 ONLY",
+      "matched_keywords": [
+        "杭州 ONLY"
+      ],
+      "title": "我恨不得给她们脸亲秃噜皮了",
+      "author": "丢丢",
+      "published_at": "2026-12-02T03:22:02Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f8eda00000000300260a6",
+      "summary": "在杭o急头白脸的媚一堆乙女妹真是爽飞了啊！！！每个人都香香的又可爱，一互动就害羞，特别是主动问可不可以亲亲的，亲了以后还凑过来贴我一下，又主动亲我一下，我感觉那时候我要长翅膀飞走了，现在已经戒断得不行了，同好们回来吧我想你们[哭惹R]还有宝宝给我发跟她贴贴的视频，看得我哈特软软… #cod乙[话题]# #cod乙女[话题]# #杭州codonly[话题]#",
+      "likes": 18,
+      "comments": 7,
+      "collects": 0,
+      "location": "广西",
+      "first_seen_at": "2026-12-02T05:02:55.777893Z",
+      "last_seen_at": "2026-12-02T05:02:55.777893Z"
+    },
+    {
+      "id": "6b0f8cd3000000002100e375",
+      "keyword": "杭州 湖滨88",
+      "matched_keywords": [
+        "杭州 湖滨88"
+      ],
+      "title": "湖滨88打卡记～",
+      "author": "肆玖屿呀^o^",
+      "published_at": "2026-12-02T03:13:23Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f8cd3000000002100e375",
+      "summary": "#某某[话题]# #撒野[话题]# #打卡[话题]# #小说[话题]# #湖滨银泰[话题]# #湖滨88[话题]# #杭州[话题]#",
+      "likes": 1,
+      "comments": 0,
+      "collects": 0,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:01:14.033853Z",
+      "last_seen_at": "2026-12-02T05:01:14.033853Z"
+    },
+    {
+      "id": "6b0f87fb0000000028039047",
+      "keyword": "杭州 湖滨88",
+      "matched_keywords": [
+        "杭州 湖滨88"
+      ],
+      "title": "注意：这是凌晨四点，不是下午四点",
+      "author": "大大的梦想家",
+      "published_at": "2026-12-02T02:52:43Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f87fb0000000028039047",
+      "summary": "大家被窝里睡觉不香吗[捂脸R] #喜茶[话题]##杭州[话题]##湖滨88[话题]#",
+      "likes": 3,
+      "comments": 15,
+      "collects": 2,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:01:36.430057Z",
+      "last_seen_at": "2026-12-02T05:01:36.430057Z"
+    },
+    {
+      "id": "6b0f8347000000001f03a79c",
+      "keyword": "杭州 ONLY",
+      "matched_keywords": [
+        "杭州 ONLY"
+      ],
+      "title": "杭o结算！震撼美味！",
+      "author": "权志龙啊志龙啊龙啊",
+      "published_at": "2026-12-02T02:32:39Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f8347000000001f03a79c",
+      "summary": "感谢葱葱老师百忙之中帮我战斗！！俺要一辈子跟随你～^_^@葱葱呀～ 让我没抢到票也吃上了美味制品！辛苦辛苦辛苦[哭惹R][哭惹R][哭惹R]#震撼美味[话题]# #就这个吃谷爽[话题]# #杭州codonly[话题]# #感谢所有人[话题]#",
+      "likes": 6,
+      "comments": 2,
+      "collects": 0,
+      "location": "上海",
+      "first_seen_at": "2026-12-02T05:03:04.696382Z",
+      "last_seen_at": "2026-12-02T05:03:04.696382Z"
+    },
+    {
+      "id": "6b0f7ba9000000003000055e",
+      "keyword": "杭州 工联CC",
+      "matched_keywords": [
+        "杭州 工联CC"
+      ],
+      "title": "杭州工联ccjustfoto宠物精灵（必出片焚决版）",
+      "author": "苹果派",
+      "published_at": "2026-12-02T02:00:09Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f7ba9000000003000055e",
+      "summary": "人生真是一片justfoto啊——— 以下都是以杭州工联cc负一层justfoto为例，我是在最里面那台机子拍滴～🫶🫶🥺 1.服装可以根据想拍的小动物提前订好。小动物们大多是奶奶的粉色蓝色紫色，穿奶油色不会出错，更协调～只有腊肠是棕色，奶牛猫是黑白～可以提前选好自己想拍的小动物～ 2.工联cc的打光比较强，修容腮红都可以打重一些，美瞳可以选大直径会更上镜～ 3.宠物精灵系列如果第一张拍的不满意，可以选择重拍，但是重新拍的会自动覆盖前一张，最后照片二选一也是最开始的第一张+重拍的最后一张，如果重拍有满意的一定要及时收手！ 4.最后的参数调节可以参考一下～工联cc店屏幕上显示的人脸很白但是小卡打印出来会泛红，以我的黑发为例实践到最后的参数是：对比度-5，饱和度-8，色温-5 工联cc店外面有很多配饰可以带进去拍，发箍帽子眼镜等等～ 对啦，宠物精灵小卡只有杭州工联CC门店才能拍～如果不想排队的宝可以周中去～ #JUSTFOTO[话题]# #justfoto大头贴[话题]# #justfoto[话题]# #justfoto宠物卡[话题]# #口袋大头贴[话题]# #justfoto文创店[话题",
+      "likes": 11,
+      "comments": 0,
+      "collects": 8,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:00:50.079017Z",
+      "last_seen_at": "2026-12-02T05:00:50.079017Z"
+    },
+    {
+      "id": "6b0f08a0000000002803af6e",
+      "keyword": "杭州 漫展",
+      "matched_keywords": [
+        "杭州 漫展"
+      ],
+      "title": "📣林德薇恩麻麻！",
+      "author": "奶瓶梓",
+      "published_at": "2026-12-02T01:30:11Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f08a0000000002803af6e",
+      "summary": "#丝言不吃包子[话题]# #林德薇恩挽昼[话题]# #绝区零FES[话题]# #布梦嘉年华[话题]# #漫展[话题]# 丝言杭州绝区零FESD2 26.11.28",
+      "likes": 23,
+      "comments": 1,
+      "collects": 14,
+      "location": "河北",
+      "first_seen_at": "2026-12-02T05:05:13.383083Z",
+      "last_seen_at": "2026-12-02T05:05:13.383083Z"
+    },
+    {
+      "id": "6b0f6e3a000000003201eab3",
+      "keyword": "杭州 湖滨88",
+      "matched_keywords": [
+        "杭州 湖滨88"
+      ],
+      "title": "想收一个111号",
+      "author": "菜菜",
+      "published_at": "2026-12-02T01:02:50Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f6e3a000000003201eab3",
+      "summary": "喜茶杭州lab 湖滨88店 今天11点前可以在湖滨面交 #喜茶杭州[话题]# #杭州喜茶lab[话题]#",
+      "likes": 0,
+      "comments": 0,
+      "collects": 0,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:01:46.000043Z",
+      "last_seen_at": "2026-12-02T05:01:46.000043Z"
+    },
+    {
+      "id": "6b0f6af6000000002003d9d5",
+      "keyword": "杭州 漫展",
+      "matched_keywords": [
+        "杭州 漫展"
+      ],
+      "title": null,
+      "author": "星露谷养鸡达人",
+      "published_at": "2026-12-02T00:48:54Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0f6af6000000002003d9d5",
+      "summary": "此人就这样自己一点没拍靠朋友们给的图过日子。 第一次跑漫展第一次做同人女第一次出cos虽然磕磕绊绊甚至自己没有拍下什么图片 但是迈出第一步之后剩下只有庆幸了。 下一次还想去，想变的更好，转出更有力的刀花。 #杭州codo[话题]#",
+      "likes": 44,
+      "comments": 2,
+      "collects": 0,
+      "location": "安徽",
+      "first_seen_at": "2026-12-02T05:05:02.565276Z",
+      "last_seen_at": "2026-12-02T05:05:02.565276Z"
+    },
     {
       "id": "6a5a000f000000000100e634",
       "keyword": "上海 BilibiliWorld",
@@ -55,24 +1445,6 @@
       "location": null,
       "first_seen_at": "2026-12-02T00:13:57.170681Z",
       "last_seen_at": "2026-12-02T00:13:57.170681Z"
-    },
-    {
-      "id": "6a5036930000000007021643",
-      "keyword": "上海 BilibiliWorld",
-      "matched_keywords": [
-        "上海 BilibiliWorld"
-      ],
-      "title": "BW2026逛展攻略｜CS展台到底有什么好玩的？👀",
-      "author": "CS:GO",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6a5036930000000007021643",
-      "summary": null,
-      "likes": 866,
-      "comments": 700,
-      "collects": 82,
-      "location": null,
-      "first_seen_at": "2026-10-18T03:25:16.185659Z",
-      "last_seen_at": "2026-12-02T00:13:57.170676Z"
     },
     {
       "id": "6a5004470000000008033e82",
@@ -381,25 +1753,6 @@
       "location": null,
       "first_seen_at": "2026-12-02T00:13:23.259051Z",
       "last_seen_at": "2026-12-02T00:13:23.259051Z"
-    },
-    {
-      "id": "6b0e858c0000000024003e86",
-      "keyword": "上海 同人展",
-      "matched_keywords": [
-        "上海 COMICUP",
-        "上海 同人展"
-      ],
-      "title": "ip正确！请5位二次元去上海COMICUP33漫展",
-      "author": "SH潮生活",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b0e858c0000000024003e86",
-      "summary": null,
-      "likes": 1805,
-      "comments": 2540,
-      "collects": 814,
-      "location": null,
-      "first_seen_at": "2026-12-01T09:37:54.457579Z",
-      "last_seen_at": "2026-12-02T00:13:23.259030Z"
     },
     {
       "id": "6b0d3c890000000016031589",
@@ -819,240 +2172,6 @@
       "last_seen_at": "2026-12-02T00:11:36.911370Z"
     },
     {
-      "id": "6afdad0f000000001603320a",
-      "keyword": "杭州 模型展",
-      "matched_keywords": [
-        "杭州 模型展"
-      ],
-      "title": "偶遇心动模型",
-      "author": "晴天",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6afdad0f000000001603320a",
-      "summary": null,
-      "likes": 1,
-      "comments": 0,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-11-21T03:18:14.611355Z",
-      "last_seen_at": "2026-12-02T00:11:18.888775Z"
-    },
-    {
-      "id": "6b0a5947000000002a01ca91",
-      "keyword": "杭州 模型展",
-      "matched_keywords": [
-        "杭州 模型展"
-      ],
-      "title": "全比例双层救援车",
-      "author": "IU.是泰熙呀！",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b0a5947000000002a01ca91",
-      "summary": null,
-      "likes": 12,
-      "comments": 0,
-      "collects": 5,
-      "location": null,
-      "first_seen_at": "2026-11-28T09:06:00.160048Z",
-      "last_seen_at": "2026-12-02T00:11:18.888769Z"
-    },
-    {
-      "id": "6af80c43000000002b025321",
-      "keyword": "杭州 模型展",
-      "matched_keywords": [
-        "杭州 模型展"
-      ],
-      "title": "杭州第二届模型展｜看完直接被种草了",
-      "author": "圆又一",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6af80c43000000002b025321",
-      "summary": null,
-      "likes": 2,
-      "comments": 0,
-      "collects": 2,
-      "location": null,
-      "first_seen_at": "2026-11-30T00:05:57.328656Z",
-      "last_seen_at": "2026-12-02T00:11:18.888757Z"
-    },
-    {
-      "id": "6b0f48f6000000003403b990",
-      "keyword": "杭州 模型展",
-      "matched_keywords": [
-        "杭州 模型展"
-      ],
-      "title": "杭州模型展限定｜兰博基尼Revuelto",
-      "author": "GT 7000",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b0f48f6000000003403b990",
-      "summary": null,
-      "likes": 22,
-      "comments": 18,
-      "collects": 9,
-      "location": null,
-      "first_seen_at": "2026-12-02T00:11:18.888740Z",
-      "last_seen_at": "2026-12-02T00:11:18.888740Z"
-    },
-    {
-      "id": "6ad18c99000000001500bfdc",
-      "keyword": "杭州 VOCALOID",
-      "matched_keywords": [
-        "杭州 VOCALOID"
-      ],
-      "title": "北京场&杭州场 两次葱韵环京的摊位记录！",
-      "author": "术语林音",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6ad18c99000000001500bfdc",
-      "summary": null,
-      "likes": 19,
-      "comments": 0,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-10-16T09:40:30.611608Z",
-      "last_seen_at": "2026-12-02T00:11:01.081958Z"
-    },
-    {
-      "id": "6abfa7c4000000001a02928d",
-      "keyword": "杭州 VOCALOID",
-      "matched_keywords": [
-        "杭州 VOCALOID"
-      ],
-      "title": "跟着铁道员一起旅行🧳",
-      "author": "月光讚花",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6abfa7c4000000001a02928d",
-      "summary": null,
-      "likes": 277,
-      "comments": 11,
-      "collects": 13,
-      "location": null,
-      "first_seen_at": "2026-10-11T03:12:51.135295Z",
-      "last_seen_at": "2026-12-02T00:11:01.081951Z"
-    },
-    {
-      "id": "6af7c4e600000000250119ab",
-      "keyword": "杭州 VOCALOID",
-      "matched_keywords": [
-        "杭州 VOCALOID"
-      ],
-      "title": "那个看起来像可疑人士的血猎",
-      "author": "影子柠檬",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6af7c4e600000000250119ab",
-      "summary": null,
-      "likes": 14,
-      "comments": 3,
-      "collects": 1,
-      "location": null,
-      "first_seen_at": "2026-11-21T03:18:00.462244Z",
-      "last_seen_at": "2026-12-02T00:11:01.081944Z"
-    },
-    {
-      "id": "6b08111b0000000026012260",
-      "keyword": "杭州 VOCALOID",
-      "matched_keywords": [
-        "杭州 VOCALOID"
-      ],
-      "title": "梦乡自由行求助力",
-      "author": "一只猫",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b08111b0000000026012260",
-      "summary": null,
-      "likes": 21,
-      "comments": 28,
-      "collects": 1,
-      "location": null,
-      "first_seen_at": "2026-11-27T00:06:46.100790Z",
-      "last_seen_at": "2026-12-02T00:11:01.081923Z"
-    },
-    {
-      "id": "6b03b614000000002a00e9ee",
-      "keyword": "杭州 ACG Live",
-      "matched_keywords": [
-        "杭州 ACG Live"
-      ],
-      "title": "地偶+乐队主办累死我了",
-      "author": "小染Some_眩晕症Megrims",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b03b614000000002a00e9ee",
-      "summary": null,
-      "likes": 93,
-      "comments": 12,
-      "collects": 16,
-      "location": null,
-      "first_seen_at": "2026-12-02T00:10:43.264485Z",
-      "last_seen_at": "2026-12-02T00:10:43.264485Z"
-    },
-    {
-      "id": "6b02cfb9000000002a013983",
-      "keyword": "杭州 ACG Live",
-      "matched_keywords": [
-        "杭州 ACG Live"
-      ],
-      "title": "【定档】杭州音乐番only4.0",
-      "author": "杭州音乐番only",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b02cfb9000000002a013983",
-      "summary": null,
-      "likes": 267,
-      "comments": 63,
-      "collects": 40,
-      "location": null,
-      "first_seen_at": "2026-11-26T00:06:42.805418Z",
-      "last_seen_at": "2026-12-02T00:10:43.264480Z"
-    },
-    {
-      "id": "6b042fec000000002b02945d",
-      "keyword": "杭州 ACG Live",
-      "matched_keywords": [
-        "杭州 ACG Live"
-      ],
-      "title": "11.29参演ACG乐队拼盘！ETA演艺活动中心",
-      "author": "打车六七十_official",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b042fec000000002b02945d",
-      "summary": null,
-      "likes": 13,
-      "comments": 1,
-      "collects": 5,
-      "location": null,
-      "first_seen_at": "2026-11-26T00:06:42.805395Z",
-      "last_seen_at": "2026-12-02T00:10:43.264472Z"
-    },
-    {
-      "id": "6b0e7bd0000000003200f355",
-      "keyword": "杭州 ACG Live",
-      "matched_keywords": [
-        "杭州 ACG Live"
-      ],
-      "title": "✨refine✨11.29拼盘顺利收官～",
-      "author": "refine",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b0e7bd0000000003200f355",
-      "summary": null,
-      "likes": 17,
-      "comments": 9,
-      "collects": 1,
-      "location": null,
-      "first_seen_at": "2026-12-01T09:35:46.506025Z",
-      "last_seen_at": "2026-12-02T00:10:43.264452Z"
-    },
-    {
-      "id": "6b0ecc9b000000003200f038",
-      "keyword": "杭州 漫展",
-      "matched_keywords": [
-        "杭州 漫展"
-      ],
-      "title": "来玩来玩🥺",
-      "author": "隔岸离江",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b0ecc9b000000003200f038",
-      "summary": null,
-      "likes": 16,
-      "comments": 5,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-12-02T00:10:26.793570Z",
-      "last_seen_at": "2026-12-02T00:10:26.793570Z"
-    },
-    {
       "id": "6b0ed3f6000000002f02ec5d",
       "keyword": "杭州 漫展",
       "matched_keywords": [
@@ -1087,78 +2206,6 @@
       "location": null,
       "first_seen_at": "2026-11-26T00:06:03.328269Z",
       "last_seen_at": "2026-12-02T00:07:43.822841Z"
-    },
-    {
-      "id": "6afdb744000000002c00e91e",
-      "keyword": "杭州 DND",
-      "matched_keywords": [
-        "杭州 DND"
-      ],
-      "title": null,
-      "author": "哈？",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6afdb744000000002c00e91e",
-      "summary": null,
-      "likes": 10,
-      "comments": 24,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-11-26T00:05:50.194910Z",
-      "last_seen_at": "2026-12-02T00:07:26.199221Z"
-    },
-    {
-      "id": "6afe9194000000002b03246d",
-      "keyword": "杭州 DND",
-      "matched_keywords": [
-        "杭州 DND"
-      ],
-      "title": "dnd短团求带！",
-      "author": "嘎嘎不熬夜",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6afe9194000000002b03246d",
-      "summary": null,
-      "likes": 1,
-      "comments": 12,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-11-26T00:05:50.194880Z",
-      "last_seen_at": "2026-12-02T00:07:26.199201Z"
-    },
-    {
-      "id": "6b050ccd000000002b038a8f",
-      "keyword": "杭州 TRPG",
-      "matched_keywords": [
-        "杭州 TRPG"
-      ],
-      "title": "为了让所有人都玩上跑团，我们做了这个…",
-      "author": "烛阴丨简单桌游的简单酱",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b050ccd000000002b038a8f",
-      "summary": null,
-      "likes": 121,
-      "comments": 32,
-      "collects": 51,
-      "location": null,
-      "first_seen_at": "2026-11-26T00:05:39.195085Z",
-      "last_seen_at": "2026-12-02T00:06:51.280267Z"
-    },
-    {
-      "id": "6b056d89000000001803858f",
-      "keyword": "杭州 TRPG",
-      "matched_keywords": [
-        "杭州 TRPG"
-      ],
-      "title": "简简单单trpg 会参加上海bgm 和杭州JM04",
-      "author": "杭州GM瘦人术士",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b056d89000000001803858f",
-      "summary": null,
-      "likes": 14,
-      "comments": 4,
-      "collects": 4,
-      "location": null,
-      "first_seen_at": "2026-11-26T00:05:39.195069Z",
-      "last_seen_at": "2026-12-02T00:06:51.280258Z"
     },
     {
       "id": "6b0f5b4e0000000034010ffd",
@@ -1261,12 +2308,12 @@
       "published_at": "2026-12-01T17:24:54Z",
       "url": "https://www.xiaohongshu.com/explore/6b0f02e60000000034008d17",
       "summary": "熬夜也得早点修出来的图，coser老师还原度巨高 #cos[话题]# #漫展返图[话题]# #场照[话题]# #杭州AP漫展[话题]# #春日野穹[话题]#",
-      "likes": 10,
+      "likes": 14,
       "comments": 0,
-      "collects": 2,
+      "collects": 4,
       "location": "浙江",
       "first_seen_at": "2026-12-02T00:09:43.459628Z",
-      "last_seen_at": "2026-12-02T00:09:43.459628Z"
+      "last_seen_at": "2026-12-02T05:05:22.519035Z"
     },
     {
       "id": "6b0ef254000000002503d3aa",
@@ -1320,7 +2367,7 @@
       "collects": 0,
       "location": "浙江",
       "first_seen_at": "2026-12-02T00:08:40.093897Z",
-      "last_seen_at": "2026-12-02T00:08:40.093897Z"
+      "last_seen_at": "2026-12-02T05:04:41.249218Z"
     },
     {
       "id": "6b0ecbef0000000034038cc3",
@@ -1338,7 +2385,7 @@
       "collects": 0,
       "location": "上海",
       "first_seen_at": "2026-12-02T00:04:51.706439Z",
-      "last_seen_at": "2026-12-02T00:04:51.706439Z"
+      "last_seen_at": "2026-12-02T05:03:16.178813Z"
     },
     {
       "id": "6b0ec548000000002c0358f5",
@@ -1418,17 +2465,17 @@
       "matched_keywords": [
         "杭州 工联CC"
       ],
-      "title": "🎉 12.2｜第三期福袋强势来袭❗️❗️",
+      "title": "🎉 12.2｜第三波福袋强势来袭❗️❗️",
       "author": "谷知谷知杭州工联 cc 店",
       "published_at": "2026-12-01T11:12:26Z",
       "url": "https://www.xiaohongshu.com/explore/6b0eab9a000000002c0162fc",
       "summary": "🔎福利继续🌸28米好价福袋，最高可得416米🎉 🎁热卖IP补货： 物华弥新 热门游戏 🎁全新IP放送: 天官赐福 魔道祖师 🎁畅销IP热卖中: 恶之环 全职高手 *活动细则与注意事项详见海报，福袋数量有限，具体售卖情况以门店实际为准 🎁蹲蹲欧皇！期待幸运鹅们的返图~🥰 坐标:浙江省杭州市上城区杭州工联CC·次元站B1谷知谷知（地铁1号线龙翔桥站A出入口） #谷知谷知[话题]# #全职高手[话题]# #福袋[话题]# #物华弥新[话题]# #洄天[话题]# #盗墓笔记[话题]# #恶之环[话题]# #杭州吃谷[话题]#",
       "likes": 3,
       "comments": 0,
-      "collects": 0,
+      "collects": 1,
       "location": "浙江",
       "first_seen_at": "2026-12-02T00:00:54.956222Z",
-      "last_seen_at": "2026-12-02T00:00:54.956222Z"
+      "last_seen_at": "2026-12-02T05:00:39.817567Z"
     },
     {
       "id": "6b0e9f84000000002503db3d",
@@ -1441,12 +2488,30 @@
       "published_at": "2026-12-01T10:20:52Z",
       "url": "https://www.xiaohongshu.com/explore/6b0e9f84000000002503db3d",
       "summary": "早就听闻四明山秋景特别美， 这次刚好有机会参加， 一路吃吃喝喝拍照， 佛系开心完成全程～ #海纶体育[话题]# #阳光申新特跑俱乐部[话题]# #杭州阳光国际跑团[话题]# #四明山越野赛[话题]# #杭州海纶国际体育俱乐部有限公司[话题]#",
-      "likes": 33,
-      "comments": 2,
-      "collects": 2,
+      "likes": 38,
+      "comments": 4,
+      "collects": 3,
       "location": "浙江",
       "first_seen_at": "2026-12-02T00:06:07.707197Z",
-      "last_seen_at": "2026-12-02T00:06:07.707197Z"
+      "last_seen_at": "2026-12-02T05:03:28.429409Z"
+    },
+    {
+      "id": "6b0cee22000000002b034b31",
+      "keyword": "杭州 in77 活动",
+      "matched_keywords": [
+        "杭州 in77 活动"
+      ],
+      "title": "拓路者·杭州湖滨in77｜围挡打卡送斜挎包",
+      "author": "拓路者 PioneerCamp",
+      "published_at": "2026-12-01T10:00:14Z",
+      "url": "https://www.xiaohongshu.com/explore/6b0cee22000000002b034b31",
+      "summary": "拓路者·杭州湖滨in77店 即将启幕🔥 📸 【围挡打卡攻略】 1.前往湖滨 in77 拓路者门店，与代言人围挡合影 2.发布小红书图文 / 视频，带话题 #湖滨in77拓路者[话题]# 并@拓路者 PioneerCamp 3.开业一周内凭发布笔记到店，可领取代言人小卡+价值229斜挎包 （​ 前 100 名！领完即止） ⏰ 【活动时间】​ 12月1日起 📍 【门店地址】 ​ 浙江省杭州市湖滨银泰in77 C区3楼 开业现场还有超多惊喜，敬请期待！ #拓路者[话题]# #做拓路者越万重山[话题]# #轻锋少年感[话题]# #鹿晗拓路者品牌全球代言人[话题]#",
+      "likes": 267,
+      "comments": 56,
+      "collects": 81,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:02:10.668099Z",
+      "last_seen_at": "2026-12-02T05:02:10.668099Z"
     },
     {
       "id": "6b0dbbaa000000001f014e1d",
@@ -1521,24 +2586,6 @@
       "last_seen_at": "2026-12-01T09:37:54.457608Z"
     },
     {
-      "id": "6b004f0d000000002c00f243",
-      "keyword": "上海 同人展",
-      "matched_keywords": [
-        "上海 同人展"
-      ],
-      "title": "12月上海居然有免费原神only？首宣来啦！",
-      "author": "魔都原神only12.19-12.20",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b004f0d000000002c00f243",
-      "summary": null,
-      "likes": 574,
-      "comments": 81,
-      "collects": 253,
-      "location": null,
-      "first_seen_at": "2026-12-01T09:37:54.457590Z",
-      "last_seen_at": "2026-12-01T09:37:54.457590Z"
-    },
-    {
       "id": "6b0e91b9000000002800cb96",
       "keyword": "上海 同人展",
       "matched_keywords": [
@@ -1575,60 +2622,6 @@
       "last_seen_at": "2026-12-01T09:37:41.207898Z"
     },
     {
-      "id": "6a567393000000000f0333ad",
-      "keyword": "上海 BML",
-      "matched_keywords": [
-        "上海 BML"
-      ],
-      "title": "谢谢BML2026✨有幸相遇.",
-      "author": "啊澜阿澜",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6a567393000000000f0333ad",
-      "summary": null,
-      "likes": 141,
-      "comments": 15,
-      "collects": 6,
-      "location": null,
-      "first_seen_at": "2026-10-09T00:14:53.458010Z",
-      "last_seen_at": "2026-12-01T09:37:41.207893Z"
-    },
-    {
-      "id": "6a57a945000000000f00775f",
-      "keyword": "上海 BML",
-      "matched_keywords": [
-        "上海 BML"
-      ],
-      "title": "你们怎么知道我偶遇了chevy  bw&bml之旅",
-      "author": "Emiliat",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6a57a945000000000f00775f",
-      "summary": null,
-      "likes": 14,
-      "comments": 4,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-09-18T05:10:50.107928Z",
-      "last_seen_at": "2026-12-01T09:37:41.207889Z"
-    },
-    {
-      "id": "6a587a46000000001d02207c",
-      "keyword": "上海 BML",
-      "matched_keywords": [
-        "上海 BML"
-      ],
-      "title": "雨中的BML电车",
-      "author": "龙猫宝宝巴士",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6a587a46000000001d02207c",
-      "summary": null,
-      "likes": 8,
-      "comments": 2,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-09-28T05:10:49.043437Z",
-      "last_seen_at": "2026-12-01T09:37:41.207885Z"
-    },
-    {
       "id": "6a590296000000000100dbe7",
       "keyword": "上海 BML",
       "matched_keywords": [
@@ -1645,96 +2638,6 @@
       "location": null,
       "first_seen_at": "2026-09-27T09:09:53.255130Z",
       "last_seen_at": "2026-12-01T09:37:41.207879Z"
-    },
-    {
-      "id": "6a5c536a00000000100298ed",
-      "keyword": "上海 BML",
-      "matched_keywords": [
-        "上海 BML"
-      ],
-      "title": "波折的BW&BML2026记/返图",
-      "author": "朝雨暮雲",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6a5c536a00000000100298ed",
-      "summary": null,
-      "likes": 14,
-      "comments": 2,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-09-27T09:09:53.255124Z",
-      "last_seen_at": "2026-12-01T09:37:41.207873Z"
-    },
-    {
-      "id": "6a641371000000000f01ec51",
-      "keyword": "上海 BML",
-      "matched_keywords": [
-        "上海 BML"
-      ],
-      "title": "bw 拍的胶卷终于洗出来了（欣小萌）",
-      "author": "小蝴蝶",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6a641371000000000f01ec51",
-      "summary": null,
-      "likes": 17,
-      "comments": 0,
-      "collects": 2,
-      "location": null,
-      "first_seen_at": "2026-09-22T09:37:53.938893Z",
-      "last_seen_at": "2026-12-01T09:37:41.207862Z"
-    },
-    {
-      "id": "6a73d1300000000025004a37",
-      "keyword": "上海 BML",
-      "matched_keywords": [
-        "上海 BML"
-      ],
-      "title": null,
-      "author": "是太阳酱不是x酱",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6a73d1300000000025004a37",
-      "summary": null,
-      "likes": 2,
-      "comments": 0,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-12-01T09:37:41.207847Z",
-      "last_seen_at": "2026-12-01T09:37:41.207847Z"
-    },
-    {
-      "id": "6ac8cc16000000001a0222e2",
-      "keyword": "上海 BW",
-      "matched_keywords": [
-        "上海 BW"
-      ],
-      "title": "BW×REDLAND REMIX｜疯狂动物城的无限可能",
-      "author": "墨澜_Jocelyn",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6ac8cc16000000001a0222e2",
-      "summary": null,
-      "likes": 36,
-      "comments": 0,
-      "collects": 6,
-      "location": null,
-      "first_seen_at": "2026-12-01T09:37:28.126654Z",
-      "last_seen_at": "2026-12-01T09:37:28.126654Z"
-    },
-    {
-      "id": "6ac84762000000001402dff1",
-      "keyword": "上海 BW",
-      "matched_keywords": [
-        "上海 BW"
-      ],
-      "title": "上海BW漫展展台拍摄/上海BW漫展跟拍/",
-      "author": "柠檬美学影像",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6ac84762000000001402dff1",
-      "summary": null,
-      "likes": 0,
-      "comments": 0,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-11-28T03:09:12.994845Z",
-      "last_seen_at": "2026-12-01T09:37:28.126649Z"
     },
     {
       "id": "6aeb42c700000000160318a4",
@@ -1755,24 +2658,6 @@
       "last_seen_at": "2026-12-01T09:37:28.126643Z"
     },
     {
-      "id": "6aec258a0000000007001e16",
-      "keyword": "上海 BW",
-      "matched_keywords": [
-        "上海 BW"
-      ],
-      "title": "上海格兰格拉索31年1983比利时代精品单桶！",
-      "author": "龙粤估酒社",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6aec258a0000000007001e16",
-      "summary": null,
-      "likes": 6,
-      "comments": 3,
-      "collects": 1,
-      "location": null,
-      "first_seen_at": "2026-11-27T05:08:07.215493Z",
-      "last_seen_at": "2026-12-01T09:37:28.126637Z"
-    },
-    {
       "id": "6af716e9000000001601a88b",
       "keyword": "上海 BW",
       "matched_keywords": [
@@ -1789,24 +2674,6 @@
       "location": null,
       "first_seen_at": "2026-11-21T09:27:39.656089Z",
       "last_seen_at": "2026-12-01T09:37:28.126624Z"
-    },
-    {
-      "id": "6b0d4409000000002a00f57c",
-      "keyword": "上海 BW",
-      "matched_keywords": [
-        "上海 BW"
-      ],
-      "title": "rt",
-      "author": "共进退",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b0d4409000000002a00f57c",
-      "summary": null,
-      "likes": 3,
-      "comments": 14,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-12-01T09:37:28.126620Z",
-      "last_seen_at": "2026-12-01T09:37:28.126620Z"
     },
     {
       "id": "6b0d7885000000002b01f717",
@@ -2404,24 +3271,6 @@
       "last_seen_at": "2026-12-01T09:35:32.707302Z"
     },
     {
-      "id": "6afdbaed000000002501eebf",
-      "keyword": "杭州 DND",
-      "matched_keywords": [
-        "杭州 DND"
-      ],
-      "title": "dnd3r虫年招募",
-      "author": "小红薯64AF6980",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6afdbaed000000002501eebf",
-      "summary": null,
-      "likes": 4,
-      "comments": 10,
-      "collects": 1,
-      "location": null,
-      "first_seen_at": "2026-11-26T00:05:50.194931Z",
-      "last_seen_at": "2026-12-01T09:34:12.277354Z"
-    },
-    {
       "id": "6b0e8913000000002003e24a",
       "keyword": "杭州 湖滨88",
       "matched_keywords": [
@@ -2504,12 +3353,12 @@
       "published_at": "2026-12-01T08:26:18Z",
       "url": "https://www.xiaohongshu.com/explore/6b0e5f4a0000000028039585",
       "summary": "杭州LINLEE疯啦🔥in77新店+百店庆双buff叠满！ 12.1起活动直接拉满✨ 😺1r就能喝鸭屎香柠檬茶，还有买一送一！ ⚠️重点是in77限定手绘大鸭！可以现场DIY，颜值巨高🥳 还有中鸭挂件、杭州主题立体拼图、各种可爱小鸭周边 🥤招牌柠檬茶、红苹果轻乳茶、红石榴冰柠茶全都有！ 想收集小鸭的宝子抓紧冲，很多都是限量！ #杭州探店[话题]# #LINLEE林里[话题]# #杭州奶茶[话题]# #in77新店[话题]# #LINLEE小鸭[话题]#",
-      "likes": 24,
-      "comments": 7,
-      "collects": 16,
+      "likes": 40,
+      "comments": 11,
+      "collects": 20,
       "location": "浙江",
       "first_seen_at": "2026-12-01T09:31:58.215708Z",
-      "last_seen_at": "2026-12-02T00:03:11.740019Z"
+      "last_seen_at": "2026-12-02T05:02:20.327040Z"
     },
     {
       "id": "6b0e8482000000002c030b61",
@@ -2599,7 +3448,7 @@
       "collects": 5,
       "location": "上海",
       "first_seen_at": "2026-12-01T09:32:15.883425Z",
-      "last_seen_at": "2026-12-02T00:03:53.940077Z"
+      "last_seen_at": "2026-12-02T05:02:32.565864Z"
     },
     {
       "id": "6b0e7e04000000002003dca5",
@@ -2725,7 +3574,7 @@
       "collects": 0,
       "location": "浙江",
       "first_seen_at": "2026-12-01T09:33:40.511708Z",
-      "last_seen_at": "2026-12-02T00:06:32.890811Z"
+      "last_seen_at": "2026-12-02T05:03:28.429449Z"
     },
     {
       "id": "6b0d4357000000002a029ea0",
@@ -2738,12 +3587,12 @@
       "published_at": "2026-12-01T06:00:13Z",
       "url": "https://www.xiaohongshu.com/explore/6b0d4357000000002a029ea0",
       "summary": "举办时间：2026年12月4日（周五）~12月18日（周五） 将会有亚克力透卡盲抽、徽章套装、文件夹、角色立牌等多款商品登场！ 活动期间，在 animate上海旗舰店、上海五角场店、杭州店、北京店、广州店、成都店、厦门店内购买#JOJO的奇妙冒险[话题]# 相关商品每满100元，即可获得随机一枚迷你卡片（全8种）！ 数量有限，先到先得哦～",
-      "likes": 36,
-      "comments": 13,
+      "likes": 38,
+      "comments": 14,
       "collects": 3,
       "location": "上海",
       "first_seen_at": "2026-12-01T09:32:27.085570Z",
-      "last_seen_at": "2026-12-02T00:04:13.576045Z"
+      "last_seen_at": "2026-12-02T05:02:32.565915Z"
     },
     {
       "id": "6a38f1e500000000150277df",
@@ -3674,12 +4523,12 @@
       "published_at": "2026-12-01T03:33:14Z",
       "url": "https://www.xiaohongshu.com/explore/6b0e3ffa000000002c037aae",
       "summary": "快慢由心，舒适开跑 跑步跟着自己的节奏，自在前行 GEL-NIMBUS 29，云朵般软弹缓震 稳稳承接每一步落地，日常通勤、慢跑都舒服 ⏰活动时间：12.1–12.30 🎁礼遇1（12.1–12.14） ✅购入明星同款白色NIMBUS29：限定跑舒适礼盒（含跑步头巾） ✅任意配色NIMBUS29：代言人限定小卡一张 🎁礼遇2（12.15–12.30） ✅购入任意配色NIMBUS29：限定托特包 💡赠品数量有限，先到先得 📍ASICS亚瑟士杭州湖滨银泰in77店 #舒适跑步鞋[话题]# #ASICS亚瑟士[话题]# #亚瑟士亚太区品牌代言人杨洋[话题]# #NIMBUS29[话题]# #ASICS亚瑟士[话题]# #缓震跑鞋[话题]# #跑鞋推荐[话题]# #跑步装备[话题]# #杭州湖滨银泰[话题]#",
-      "likes": 96,
+      "likes": 103,
       "comments": 0,
       "collects": 4,
       "location": "浙江",
       "first_seen_at": "2026-12-02T00:03:11.740037Z",
-      "last_seen_at": "2026-12-02T00:03:11.740037Z"
+      "last_seen_at": "2026-12-02T05:02:20.327050Z"
     },
     {
       "id": "6b0e3dcb00000000290249c7",
@@ -3764,12 +4613,12 @@
       "published_at": "2026-12-01T02:42:01Z",
       "url": "https://www.xiaohongshu.com/explore/6b0e33f9000000002503c63f",
       "summary": "震撼联动‼️训练家们这波又要集体出动了⚡️ 12月1日起，星巴克 × 宝可梦活动开启🤩 ☕ 芝士醇拿铁系列回归 芝士醇拿铁｜清柠芝士醇拿铁 黑芝麻软心芝士醇拿铁 🍮 御三家布丁 牛乳｜杰尼龟 巧克力｜小火龙 抹茶｜妙蛙种子 三只刚好凑一盒精灵球三联装。 📦 周边按日期蹲 12.1 光栅卡｜42.9r：指定大杯饮品 1 杯＋随机光栅卡 1 张 12.4 收纳袋｜59.9r（指定食品＋袋）/ 69.9r（指定饮品＋袋），款式随机 12.8 磁吸日历｜69.9r：指定大杯饮品 1 杯＋日历 1 套 12.18 勺子｜36.9r（食品＋勺）/ 49.9r（饮品＋勺），款式随机 14 款联名杯套和纸袋随杯给 店里星杯和其他联名周边也有哦～ 训练家们进去容易出不来… 📍杭州湖滨银泰in77 D区LG1 #杭州湖滨银泰in77[话题]# #星巴克宝可梦联名[话题]# #星巴克芝士醇拿铁进化了[话题]# #来星巴克遇见宝可梦[话题]# #宝可梦[话题]# #皮卡丘[话题]# #宝可梦30周年[话题]#",
-      "likes": 146,
-      "comments": 140,
+      "likes": 57,
+      "comments": 137,
       "collects": 6,
       "location": "浙江",
       "first_seen_at": "2026-12-01T05:01:52.529099Z",
-      "last_seen_at": "2026-12-02T00:03:11.739982Z"
+      "last_seen_at": "2026-12-02T05:02:20.327020Z"
     },
     {
       "id": "6b0e3260000000002803a494",
@@ -3818,12 +4667,12 @@
       "published_at": "2026-12-01T02:00:30Z",
       "url": "https://www.xiaohongshu.com/explore/6b0d4184000000002501c869",
       "summary": "妖精的尾巴 FAIRY TAIL 20th anniversary fair in animate举办决定！ 举办时间：2026年12月4日（周五）~12月28日（周一） 将会有徽章盲盒、迷你相框式冰箱贴盲盒、文件夹、明信片及角色亚克力砖等多款商品登场！ 活动期间，在 animate上海旗舰店、上海五角场店、杭州店、北京店、广州店、成都店、厦门店内购买#妖精的尾巴[话题]# 相关商品每满50元，即可获得随机一枚插图卡（全6种）！ 数量有限，先到先得哦～",
-      "likes": 62,
+      "likes": 64,
       "comments": 5,
       "collects": 15,
       "location": "上海",
       "first_seen_at": "2026-12-02T00:03:53.940101Z",
-      "last_seen_at": "2026-12-02T00:03:53.940101Z"
+      "last_seen_at": "2026-12-02T05:02:32.565900Z"
     },
     {
       "id": "6b0e284b000000002c03390a",
@@ -4864,12 +5713,12 @@
       "published_at": "2026-11-30T13:53:46Z",
       "url": "https://www.xiaohongshu.com/explore/6b0d7fea000000002b005d73",
       "summary": "#热爱运动热爱自己[话题]# 西湖群山·标毅线｜老和云起启程，止于吴山大观 24.18公里，累计爬升1449米 一路穿过十里琅珰、虎跑、玉皇山，二十余座山头连绵相接 和跑团伙伴一起，用脚步串起西湖的山与湖 5小时11分，山野有风，同行有伴，圆满收官🏃‍♀️ #杭州标毅线[话题]# #西湖徒步[话题]# #TOPNB跑团[话题]# #徒步[话题]##跑了就友[话题]# #跑友圈[话题]# #小红书市集跑山季[话题]# #北高峰爬山[话题]# #我的户外挂件[话题]#",
-      "likes": 3,
+      "likes": 4,
       "comments": 2,
       "collects": 0,
       "location": "上海",
       "first_seen_at": "2026-12-01T00:03:17.969324Z",
-      "last_seen_at": "2026-12-02T00:06:32.890819Z"
+      "last_seen_at": "2026-12-02T05:03:28.429455Z"
     },
     {
       "id": "6b0d71f1000000001802d24f",
@@ -5008,12 +5857,12 @@
       "published_at": "2026-11-30T10:01:29Z",
       "url": "https://www.xiaohongshu.com/explore/6b0d2428000000002a02c15b",
       "summary": "★新情报解禁★ 「妹妹、他人、妄想症」x Gratte 举办决定[喝奶茶R] 举办时间：2026年12月4日（周五）~2027年1月3日（周日） 展开店铺：animate上海旗舰店、成都店、杭州店、北京店、厦门店内Gratte区域 【特典情报】 活动期间，每购买相关饮食1份，即可随机获得【杯垫(全9种)】一枚（详见p2） *特典为随机发放，不可指定款式 *数量有限，发完即止 【🍊预约】 Gratte购买需要在animate官方🍊「CLUB animate」进行预约 一个预约号限购5杯饮品3块饼干（由于饮料制作时限，第三杯起将以兑换券形式发售） *请先定位Comic Store上海店/animate成都店/animatecafe STAND 杭州店/animate北京店/animate厦门店再点开哦 #妹妹他人妄想症[话题]# #SerenityForge[话题]#",
-      "likes": 57,
+      "likes": 58,
       "comments": 8,
       "collects": 6,
       "location": "上海",
       "first_seen_at": "2026-12-01T00:02:01.821328Z",
-      "last_seen_at": "2026-12-02T00:04:13.576061Z"
+      "last_seen_at": "2026-12-02T05:02:32.565929Z"
     },
     {
       "id": "6b0d46e1000000000d0099b8",
@@ -5786,12 +6635,12 @@
       "published_at": "2026-11-30T08:59:25Z",
       "url": "https://www.xiaohongshu.com/explore/6b0d3aed000000001803860c",
       "summary": "时间：本周六 地点：杭州主城区 模组规则 ：coc7th 模组背景 ：1920s 经典克苏鲁 • 车卡要求 ： ◦ 480不含运或天命五选一，属性40/90，技能50/80 ◦ 可孤可燃 ◦ 可自行车卡，婉拒老卡 ◦ 可自行设定背景 ◦ 推荐技能：COC几件套，一定的战斗技能 #oc[话题]# #trpg跑团[话题]# #trpg[话题]# #COC[话题]# #coc[话题]# #克苏鲁跑团[话题]# #招人[话题]# #招募令[话题]# #跑团[话题]# #正在开团[话题]#",
-      "likes": 3,
+      "likes": 4,
       "comments": 1,
-      "collects": 0,
+      "collects": 1,
       "location": "浙江",
       "first_seen_at": "2026-11-30T09:33:21.551901Z",
-      "last_seen_at": "2026-12-02T00:06:51.280233Z"
+      "last_seen_at": "2026-12-02T05:03:42.779895Z"
     },
     {
       "id": "6b0d3aab0000000023010dd6",
@@ -6332,24 +7181,6 @@
       "location": null,
       "first_seen_at": "2026-11-30T05:08:16.708387Z",
       "last_seen_at": "2026-11-30T05:08:16.708387Z"
-    },
-    {
-      "id": "6b091dbc000000002a02b3ac",
-      "keyword": "杭州 桌游 跑团",
-      "matched_keywords": [
-        "杭州 桌游 跑团"
-      ],
-      "title": null,
-      "author": "gls",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6b091dbc000000002a02b3ac",
-      "summary": null,
-      "likes": 1,
-      "comments": 10,
-      "collects": 0,
-      "location": null,
-      "first_seen_at": "2026-11-27T09:37:24.936509Z",
-      "last_seen_at": "2026-11-30T05:08:03.678959Z"
     },
     {
       "id": "6b0c373c000000002b01cd9c",
@@ -6979,7 +7810,7 @@
       "collects": 0,
       "location": "浙江",
       "first_seen_at": "2026-11-30T05:03:07.696020Z",
-      "last_seen_at": "2026-12-02T00:06:32.890795Z"
+      "last_seen_at": "2026-12-02T05:03:28.429438Z"
     },
     {
       "id": "6b0cdbfa0000000023013681",
@@ -8041,17 +8872,17 @@
       "matched_keywords": [
         "杭州 COC"
       ],
-      "title": "杭州西湖区个人转租两室loft",
+      "title": "杭州西湖区个人转租两室loft 【诚意可小刀】",
       "author": "慕兔膳🐰",
       "published_at": "2026-11-29T11:17:58Z",
       "url": "https://www.xiaohongshu.com/explore/6b0c09e600000000250084ce",
       "summary": "因工作变动特转租温馨小屋，50平左右loft，两室一厅，家具家电齐全，宠物友好，可以做饭，小区环境优美周边配套设施齐全，月租押一付一2800押一付多可谈，房间朝南，民水民电，水4.5/吨电0.7/度，离地铁站一公里，离商场几百米，房间在八楼，可以看到江景，房间明年八月到期，小区住户楼下停车免费#LOFT[话题]# #转租[话题]# #不豪华但是简单温馨[话题]##coc理想城[话题]# #coc理想城转租[话题]# #个人转租[话题]# #loft复式公寓[话题]# #转塘转租[话题]# #宋城转租[话题]# #转塘租房[话题]#",
-      "likes": 2,
-      "comments": 5,
-      "collects": 4,
+      "likes": 5,
+      "comments": 9,
+      "collects": 5,
       "location": "浙江",
       "first_seen_at": "2026-11-30T00:04:23.082268Z",
-      "last_seen_at": "2026-11-30T09:34:03.863480Z"
+      "last_seen_at": "2026-12-02T05:04:18.905871Z"
     },
     {
       "id": "6b0bf6f8000000002b038189",
@@ -10314,7 +11145,7 @@
       "collects": 0,
       "location": "浙江",
       "first_seen_at": "2026-11-29T03:04:10.953201Z",
-      "last_seen_at": "2026-12-02T00:07:07.925235Z"
+      "last_seen_at": "2026-12-02T05:03:54.915665Z"
     },
     {
       "id": "6b0abd24000000002b02a270",
@@ -11454,24 +12285,6 @@
       "location": null,
       "first_seen_at": "2026-11-21T09:27:39.656085Z",
       "last_seen_at": "2026-11-28T03:09:12.994819Z"
-    },
-    {
-      "id": "6affd838000000002b01b18d",
-      "keyword": "上海 BW",
-      "matched_keywords": [
-        "上海 BW"
-      ],
-      "title": "求上海bw抢票指导😭",
-      "author": "🤯",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6affd838000000002b01b18d",
-      "summary": null,
-      "likes": 15,
-      "comments": 25,
-      "collects": 2,
-      "location": null,
-      "first_seen_at": "2026-11-21T09:27:39.656073Z",
-      "last_seen_at": "2026-11-28T03:09:12.994813Z"
     },
     {
       "id": "6b017463000000000902043d",
@@ -15592,6 +16405,24 @@
       "last_seen_at": "2026-11-27T05:07:19.076041Z"
     },
     {
+      "id": "6b07d2cb000000002b01f5c0",
+      "keyword": "杭州 湖滨88",
+      "matched_keywords": [
+        "杭州 湖滨88"
+      ],
+      "title": "喜茶杭州湖滨Lab2.0！！",
+      "author": "迷糊小熊",
+      "published_at": "2026-11-26T06:33:47Z",
+      "url": "https://www.xiaohongshu.com/explore/6b07d2cb000000002b01f5c0",
+      "summary": "终于开来杭州啦[哇R] 桂花龙井超级好喝 开业必点！[喝奶茶R] 唯一咸口的咖喱牛肉生拿滋 也很推荐！ 周边小卡都很不错 收获满满[派对R] 手账自带的内容很丰富 配件超级多 值得入不错～ 但是要注意！全新的每一页都有点粘连在一块 撕开的时候小心点 见P7 已撕坏[哭惹R] #喜茶[话题]# #喜茶杭州湖滨lab店[话题]# #杭州[话题]# #喜茶新品[话题]#",
+      "likes": 93,
+      "comments": 34,
+      "collects": 16,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:01:25.641189Z",
+      "last_seen_at": "2026-12-02T05:01:25.641189Z"
+    },
+    {
       "id": "6b07d26e00000000260121dd",
       "keyword": "杭州 跑团",
       "matched_keywords": [
@@ -17554,7 +18385,7 @@
       "collects": 5,
       "location": "浙江",
       "first_seen_at": "2026-12-02T00:08:00.934878Z",
-      "last_seen_at": "2026-12-02T00:08:00.934878Z"
+      "last_seen_at": "2026-12-02T05:04:41.249200Z"
     },
     {
       "id": "6b040670000000001c033487",
@@ -20316,7 +21147,7 @@
       "collects": 0,
       "location": "浙江",
       "first_seen_at": "2026-11-21T03:09:16.807872Z",
-      "last_seen_at": "2026-12-02T00:06:51.280276Z"
+      "last_seen_at": "2026-12-02T05:03:42.779938Z"
     },
     {
       "id": "6afeef460000000018026b9a",
@@ -20390,6 +21221,24 @@
       "location": "浙江",
       "first_seen_at": "2026-11-21T03:09:29.127078Z",
       "last_seen_at": "2026-11-22T03:12:25.660375Z"
+    },
+    {
+      "id": "6afe43cf000000002c00ef3e",
+      "keyword": "杭州 快闪",
+      "matched_keywords": [
+        "杭州 快闪"
+      ],
+      "title": "妖尾杭州快闪无偿接吞满赠",
+      "author": "小蚊不是虫",
+      "published_at": "2026-11-19T00:33:19Z",
+      "url": "https://www.xiaohongshu.com/explore/6afe43cf000000002c00ef3e",
+      "summary": "我是27号下班去，可能6点左右到，自己也会买。如果没买到28号周六早上也会再去 无偿吞满赠 二编：今天是29号，满赠海报没有了所以吃满赠的老师会没有海报。有很多零星的旧制品缺货了，新品今天看余量很多。 三编：没货的东西越来越多了，虽然会一直接到快闪关闭，但吞满赠会需要凑到599才会去一趟。时间会比较久了。 快递实收不包U，不收打包费#妖精的尾巴[话题]# #妖精的尾巴快闪[话题]#",
+      "likes": 36,
+      "comments": 17,
+      "collects": 4,
+      "location": "浙江",
+      "first_seen_at": "2026-12-02T05:06:42.686317Z",
+      "last_seen_at": "2026-12-02T05:06:42.686317Z"
     },
     {
       "id": "6afdc025000000002a01d747",
@@ -21211,24 +22060,6 @@
       "location": null,
       "first_seen_at": "2026-10-18T03:25:16.185664Z",
       "last_seen_at": "2026-11-11T05:16:03.588607Z"
-    },
-    {
-      "id": "6a6b60530000000032020690",
-      "keyword": "上海 BilibiliWorld",
-      "matched_keywords": [
-        "上海 BilibiliWorld"
-      ],
-      "title": "40万二次元挤爆上海🔥这届BW我脚废了但值得",
-      "author": "二次元分身",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6a6b60530000000032020690",
-      "summary": null,
-      "likes": 29,
-      "comments": 3,
-      "collects": 15,
-      "location": null,
-      "first_seen_at": "2026-11-11T05:16:03.588595Z",
-      "last_seen_at": "2026-11-11T05:16:03.588595Z"
     },
     {
       "id": "6a634507000000000c003001",
@@ -33112,24 +33943,6 @@
       "location": null,
       "first_seen_at": "2026-11-04T00:10:16.058224Z",
       "last_seen_at": "2026-11-04T00:10:16.058224Z"
-    },
-    {
-      "id": "6ae830e3000000001803821f",
-      "keyword": "杭州 桌游",
-      "matched_keywords": [
-        "杭州 桌游"
-      ],
-      "title": "杭州英语角｜找8个朋友边玩桌游边练英语!",
-      "author": "是鎏霖耶",
-      "published_at": null,
-      "url": "https://www.xiaohongshu.com/explore/6ae830e3000000001803821f",
-      "summary": null,
-      "likes": 5,
-      "comments": 4,
-      "collects": 3,
-      "location": null,
-      "first_seen_at": "2026-11-04T00:09:58.927035Z",
-      "last_seen_at": "2026-11-04T00:09:58.927035Z"
     },
     {
       "id": "6ae9b7fe000000001a027cd1",
