@@ -1,17 +1,19 @@
 {
-  "updated_at": "2026-12-13T17:09:17.639109+08:00",
+  "updated_at": "2026-12-14T08:09:03.372953+08:00",
   "collector_status": "ok",
   "login_status": "ok",
   "last_github_upload_status": "ok",
-  "full_result_count": 4871,
+  "full_result_count": 4902,
   "latest_result_count": 200,
   "latest_window_days": 7,
-  "last_successful_run": "2026-12-13T17:09:17.639109+08:00",
+  "last_successful_run": "2026-12-14T08:09:03.372953+08:00",
   "failed_keywords": [],
-  "warnings": [],
+  "warnings": [
+    "1 public detail request(s) failed or timed out"
+  ],
   "failed_keyword_details": [],
   "search_fallback_success": [],
   "search_fallback_success_count": 0,
   "search_failure_count": 0,
-  "detail_failure_count": 0
+  "detail_failure_count": 1
 }
