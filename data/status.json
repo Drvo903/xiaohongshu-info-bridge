@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-17T17:40:25.350450+08:00",
+  "updated_at": "2026-12-18T08:08:51.427458+08:00",
   "collector_status": "ok",
   "login_status": "ok",
   "last_github_upload_status": "ok",
-  "full_result_count": 4912,
+  "full_result_count": 4942,
   "latest_result_count": 200,
   "latest_window_days": 7,
-  "last_successful_run": "2026-12-17T17:40:25.350450+08:00",
+  "last_successful_run": "2026-12-18T08:08:51.427458+08:00",
   "failed_keywords": [],
-  "warnings": [
-    "1 keyword(s) recovered by fallback"
-  ],
+  "warnings": [],
   "failed_keyword_details": [],
-  "search_fallback_success": [
-    "杭州 ONLY 同人展"
-  ],
-  "search_fallback_success_count": 1,
+  "search_fallback_success": [],
+  "search_fallback_success_count": 0,
   "search_failure_count": 0,
   "detail_failure_count": 0
 }
