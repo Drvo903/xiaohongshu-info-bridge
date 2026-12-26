@@ -1,30 +1,17 @@
 {
-  "updated_at": "2026-12-25T17:38:38.183872+08:00",
-  "collector_status": "partial",
+  "updated_at": "2026-12-26T11:08:16.714797+08:00",
+  "collector_status": "ok",
   "login_status": "ok",
   "last_github_upload_status": "ok",
-  "full_result_count": 5258,
+  "full_result_count": 5310,
   "latest_result_count": 200,
   "latest_window_days": 7,
-  "last_successful_run": "2026-12-25T17:38:38.183872+08:00",
-  "failed_keywords": [
-    "杭州 animate 活动"
-  ],
-  "warnings": [
-    "1 keyword(s) failed",
-    "1 public detail request(s) failed or timed out"
-  ],
-  "failed_keyword_details": [
-    {
-      "keyword": "杭州 animate 活动",
-      "stage": "search",
-      "reason": "mcp_connection_error",
-      "attempts": 1,
-      "fallback_used": false
-    }
-  ],
+  "last_successful_run": "2026-12-26T11:08:16.714797+08:00",
+  "failed_keywords": [],
+  "warnings": [],
+  "failed_keyword_details": [],
   "search_fallback_success": [],
   "search_fallback_success_count": 0,
-  "search_failure_count": 1,
-  "detail_failure_count": 1
+  "search_failure_count": 0,
+  "detail_failure_count": 0
 }
